@@ -10,12 +10,12 @@
         <td>Set your MAL profile</td>
     </tr>
     <tr>
-        <td>removeProfile</td>
-        <td>Remove your MAL profile (you wont get pings then)</td>
-    </tr>
-    <tr>
         <td>getProfile</td>
         <td>Get a brief overview of your MAL profile</td>
+    </tr>
+    <tr>
+        <td>removeProfile</td>
+        <td>Remove your MAL profile (you wont get pings then)</td>
     </tr>
 </table>
 
@@ -48,7 +48,7 @@
         <td>Ignore an anime (don't send pings for a certain anime)</td>
     </tr>
     <tr>
-        <td>ignoreManga &#60;manganame&#62;</td>
+        <td>ignoreManga &#60;manga name&#62;</td>
         <td>Ignore a manga (don't send pings for a certain manga)</td>
     </tr>
     <tr>
