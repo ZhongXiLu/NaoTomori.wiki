@@ -37,11 +37,11 @@
 <table>
     <tr>
         <td>setAnimeSource &#60;anime source&#62;</td>
-        <td>Set the anime source for retrieving new anime<br>For available sources, check the <a href="https://github.com/ZhongXiLu/NaoTomori#nao-tomori">README</a> (set source to "none" to remove the anime source)</td>
+        <td>Set the anime source for retrieving new anime<br>Either "GoGoAnime" or "none" to remove the anime source</td>
     </tr>
     <tr>
         <td>setMangaSource &#60;manga source&#62;</td>
-        <td>Set the manga source for retrieving new manga<br>For available sources, check the <a href="https://github.com/ZhongXiLu/NaoTomori#nao-tomori">README</a> (set source to "none" to remove the manga source)</td>
+        <td>Set the manga source for retrieving new manga<br>Either "MangaDex" or "none" to remove the manga source</td>
     </tr>
     <tr>
         <td>ignoreAnime &#60;anime name&#62;</td>
