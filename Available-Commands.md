@@ -11,11 +11,11 @@
     </tr>
     <tr>
         <td>getProfile</td>
-        <td>Get a brief overview of your MAL profile</td>
+        <td>Get an overview of your MAL profile<br>It will show the number of anime and manga that you are currently watching/reading or planning to watch/read</td>
     </tr>
     <tr>
         <td>removeProfile</td>
-        <td>Remove your MAL profile (you wont get pings then)</td>
+        <td>Remove your MAL profile (you wont receive pings anymore)</td>
     </tr>
 </table>
 
@@ -28,7 +28,7 @@
     </tr>
     <tr>
         <td>setPrefix &#60;prefix character(s)&#62;</td>
-        <td>Set the prefix of the bot</td>
+        <td>Set the prefix for the bot commands</td>
     </tr>
 </table>
 
@@ -37,11 +37,11 @@
 <table>
     <tr>
         <td>setAnimeSource &#60;anime source&#62;</td>
-        <td>Set the anime source for retrieving new anime<br>Either "GoGoAnime" or "none" to remove the anime source</td>
+        <td>Set the anime source for retrieving new anime<br>Either "GoGoAnime" or "none" if you don't want to receive any anime notifcations</td>
     </tr>
     <tr>
         <td>setMangaSource &#60;manga source&#62;</td>
-        <td>Set the manga source for retrieving new manga<br>Either "MangaDex" or "none" to remove the manga source</td>
+        <td>Set the manga source for retrieving new manga<br>Either "MangaDex" or "none" if you don't want to receive any manga notifcations</td>
     </tr>
     <tr>
         <td>ignoreAnime &#60;anime name&#62;</td>
